@@ -298,6 +298,10 @@ export type UserUpdateMe = {
      * Email
      */
     email?: string | null;
+    /**
+     * Is Superuser
+     */
+    is_superuser?: boolean | null;
 };
 
 /**

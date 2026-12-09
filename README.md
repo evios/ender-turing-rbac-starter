@@ -1,5 +1,9 @@
 # Full Stack FastAPI Template
 
+> Ender Turing developer assessment starter. Use this repository for the
+> [test assignment](https://github.com/evios/Fullstack-Dev-Test-Task); it is not
+> intended as a production template.
+
 [![Test Docker Compose](../../actions/workflows/test-docker-compose.yml/badge.svg)](../../actions/workflows/test-docker-compose.yml)
 [![Test Backend](../../actions/workflows/test-backend.yml/badge.svg)](../../actions/workflows/test-backend.yml)
 
