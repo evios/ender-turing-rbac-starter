@@ -18,10 +18,6 @@ workflows:
         - 'astral-sh/setup-uv@v10.4.0'
     '.github/workflows/deploy-docker-compose.yml':
         - 'actions/checkout@v7.0.1'
-    '.github/workflows/deploy.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.4.0'
-        - 'oven-sh/setup-bun@v2.2.0'
     '.github/workflows/detect-conflicts.yml':
         - 'eps1lon/actions-label-merge-conflict@v3.1.0'
     '.github/workflows/guard-dependencies.yml':
